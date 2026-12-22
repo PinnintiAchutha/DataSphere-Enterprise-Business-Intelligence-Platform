@@ -47,12 +47,12 @@ def render_governance_admin_view(
             st.dataframe(
                 [
                     {
-                        "Timestamp": l.created_at.isoformat(),
-                        "Actor": l.actor_email,
-                        "Action": l.action,
-                        "Resource": l.resource_type,
+                        "Timestamp": entry.created_at.isoformat(),
+                        "Actor": entry.actor_email,
+                        "Action": entry.action,
+                        "Resource": entry.resource_type,
                     }
-                    for l in logs
+                    for entry in logs
                 ],
                 use_container_width=True,
             )

@@ -1,7 +1,7 @@
 """ETL pipeline management and execution engine."""
 
-from datetime import UTC, datetime
 import time
+from datetime import UTC, datetime
 from typing import Any
 
 import pandas as pd

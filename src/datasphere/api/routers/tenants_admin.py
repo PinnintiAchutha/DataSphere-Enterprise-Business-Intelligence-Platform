@@ -118,14 +118,14 @@ def get_audit_logs(
     )
     return [
         {
-            "id": l.id,
-            "actor_email": l.actor_email,
-            "action": l.action,
-            "resource_type": l.resource_type,
-            "resource_id": l.resource_id,
-            "created_at": l.created_at.isoformat(),
+            "id": entry.id,
+            "actor_email": entry.actor_email,
+            "action": entry.action,
+            "resource_type": entry.resource_type,
+            "resource_id": entry.resource_id,
+            "created_at": entry.created_at.isoformat(),
         }
-        for l in logs
+        for entry in logs
     ]
 
 

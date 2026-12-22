@@ -1,7 +1,7 @@
 """Shared domain validators for slugs, emails, identifiers, and date ranges."""
 
-from datetime import date
 import re
+from datetime import date
 
 from datasphere.core.exceptions import ValidationError
 
