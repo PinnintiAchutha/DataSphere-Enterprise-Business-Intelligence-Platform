@@ -1,0 +1,29 @@
+services:
+  api:
+    build: .
+    container_name: datasphere-api
+    ports:
+      - "8000:8000"
+    environment:
+      - DATASPHERE_APP_ENV=production
+      - DATASPHERE_DATABASE_URL=sqlite:///./data/datasphere.db
+    volumes:
+      - datasphere_data:/app/data
+    command: uvicorn datasphere.api.app:create_app --factory --host 0.0.0.0 --port 8000
+
+  dashboard:
+    build: .
+    container_name: datasphere-dashboard
+    ports:
+      - "8501:8501"
+    environment:
+      - DATASPHERE_DATABASE_URL=sqlite:///./data/datasphere.db
+      - DATASPHERE_API_BASE_URL=http://api:8000/api/v1
+    volumes:
+      - datasphere_data:/app/data
+    depends_on:
+      - api
+    command: streamlit run src/datasphere/dashboard/app.py --server.address 0.0.0.0 --server.port 8501
+
+volumes:
+  datasphere_data:
