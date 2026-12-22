@@ -1,7 +1,7 @@
 """Idempotent local database seed script generating realistic enterprise BI data."""
 
-from datetime import UTC, datetime, timedelta
 import random
+from datetime import UTC, datetime, timedelta
 
 from sqlalchemy import select
 from sqlalchemy.orm import Session

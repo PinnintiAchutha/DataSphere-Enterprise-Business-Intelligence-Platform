@@ -2,8 +2,8 @@
 
 from collections.abc import Generator
 
-from fastapi.testclient import TestClient
 import pytest
+from fastapi.testclient import TestClient
 
 from datasphere.api.app import create_app
 from datasphere.core.config import Settings, get_settings

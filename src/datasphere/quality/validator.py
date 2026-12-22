@@ -1,7 +1,7 @@
 """Rule-based data validation engine."""
 
-from dataclasses import dataclass
 import re
+from dataclasses import dataclass
 from typing import Any
 
 import pandas as pd

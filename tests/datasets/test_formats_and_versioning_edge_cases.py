@@ -1,7 +1,7 @@
 """Edge-case tests for DatasetParser, DatasetExporter, and DatasetService."""
 
-from pathlib import Path
 import sqlite3
+from pathlib import Path
 
 import pandas as pd
 import pytest

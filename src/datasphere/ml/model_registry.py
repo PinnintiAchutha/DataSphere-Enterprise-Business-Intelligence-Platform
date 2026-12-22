@@ -1,8 +1,7 @@
 """Local ML Model Registry for training, saving, loading, and scoring Scikit-learn models."""
 
-from datetime import UTC, datetime
 import json
-from pathlib import Path
+from datetime import UTC, datetime
 from typing import Any
 
 import joblib

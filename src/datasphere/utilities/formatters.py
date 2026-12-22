@@ -1,7 +1,7 @@
 """Formatting, fiscal calendar, and cron validation utilities."""
 
-from datetime import date, datetime
 import re
+from datetime import date, datetime
 
 _CRON_PART_RE = re.compile(r"^(\*|\d+|\*/\d+|\d+-\d+|\d+(,\d+)*)$")
 
