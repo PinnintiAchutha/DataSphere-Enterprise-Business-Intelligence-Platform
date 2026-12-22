@@ -1,7 +1,7 @@
 """FastAPI authentication and RBAC dependencies."""
 
-from collections.abc import Callable
 import hashlib
+from collections.abc import Callable
 
 from fastapi import Depends, Header
 from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer

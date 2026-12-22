@@ -1,6 +1,5 @@
 """Tests for StatisticalAnalyzer, TimeSeriesAnalyzer, and KpiAndPnlEngine."""
 
-import pandas as pd
 
 from datasphere.analytics.kpi_pnl import KpiAndPnlEngine
 from datasphere.analytics.statistics import StatisticalAnalyzer
