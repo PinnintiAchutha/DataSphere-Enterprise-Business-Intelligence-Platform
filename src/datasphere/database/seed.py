@@ -48,7 +48,7 @@ def seed_database(session: Session) -> dict[str, str]:
     users = [
         User(
             tenant_id=tenant.id,
-            email="admin@datasphere.local",
+            email="admin@datasphere.io",
             username="admin",
             full_name="Elena Vance",
             hashed_password=hasher.hash_password("Admin@12345"),
@@ -57,7 +57,7 @@ def seed_database(session: Session) -> dict[str, str]:
         ),
         User(
             tenant_id=tenant.id,
-            email="analyst@datasphere.local",
+            email="analyst@datasphere.io",
             username="analyst",
             full_name="Marcus Chen",
             hashed_password=hasher.hash_password("Analyst@12345"),
@@ -66,7 +66,7 @@ def seed_database(session: Session) -> dict[str, str]:
         ),
         User(
             tenant_id=tenant.id,
-            email="exec@datasphere.local",
+            email="exec@datasphere.io",
             username="executive",
             full_name="Sophia Patel",
             hashed_password=hasher.hash_password("Exec@12345"),
