@@ -19,6 +19,7 @@ dependencies = [
     "alembic>=1.13.0",
     "pydantic>=2.7.0",
     "pydantic-settings>=2.2.0",
+    "email-validator>=2.1.0",
     "pandas>=2.2.0",
     "numpy>=1.26.0",
     "scipy>=1.13.0",

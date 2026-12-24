@@ -23,6 +23,17 @@ uvicorn datasphere.api.app:create_app --factory --reload
 streamlit run src/datasphere/dashboard/app.py
 ```
 
+## Testing
+
+Install development dependencies and run the test suite:
+
+```bash
+python -m pip install -e ".[dev]"
+python -m pytest
+```
+
+The same test command runs in the GitHub Actions workflow.
+
 Default seeded accounts (local development):
 - **Admin**: `admin@datasphere.io` / `Admin@12345`
 - **Analyst**: `analyst@datasphere.io` / `Analyst@12345`
